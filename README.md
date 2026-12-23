@@ -109,6 +109,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0036-valid-sudoku](https://github.com/Sakshamroy/neetcode-submissions/tree/main/0036-valid-sudoku/) | Medium |
 | [0053-maximum-subarray](https://github.com/Sakshamroy/neetcode-submissions/tree/main/0053-maximum-subarray/) | Medium |
 | [0169-majority-element](https://github.com/Sakshamroy/neetcode-submissions/tree/main/0169-majority-element/) | Easy |
+| [0704-binary-search](https://github.com/Sakshamroy/neetcode-submissions/tree/main/0704-binary-search/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -194,4 +195,8 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/Sakshamroy/neetcode-submissions/tree/main/0169-majority-element/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0704-binary-search](https://github.com/Sakshamroy/neetcode-submissions/tree/main/0704-binary-search/) | Easy |
 <!---LeetCode Topics End-->
